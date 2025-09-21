@@ -1,0 +1,101 @@
+/* Header background */
+.navbar {
+    background: linear-gradient(90deg, #4b2c20, #7b4a32); /* coffee brown gradient */
+    padding: 0.8rem 2rem;
+    border-bottom: 3px solid #f7c08a;
+    border-bottom: 3px solid #f7c08a !important;
+  }
+  
+  /* Brand logo + text */
+  .navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #f7c08a !important;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-transform: uppercase;
+  }
+
+  
+
+
+  
+  /* Nav links */
+  /*
+  .navbar-nav .nav-link {
+    color: #fff !important;   
+    font-size: 1rem;
+    margin: 0 0.6rem;
+    transition: all 0.3s ease;
+  }
+  
+  /* Hover effect 
+  .navbar-nav .nav-link:hover {
+    color: #f7c08a !important; 
+    text-decoration: none;
+  }
+  
+  /* Active link 
+  .navbar-nav .nav-link.active {
+    color: #f7c08a !important;
+    border-bottom: 2px solid #f7c08a;
+  }
+  
+*/
+
+  /* Dropdown menu */
+  .dropdown-menu {
+    background: #4b2c20;
+  }
+  
+  .dropdown-menu .dropdown-item {
+    color: #fff;
+    transition: all 0.3s ease;
+  }
+  
+  .dropdown-menu .dropdown-item:hover {
+    background: #7b4a32;
+    color: #f7c08a;
+  }
+  
+  /* Badge (cart) */
+  .ant-badge {
+    margin-left: 5px;
+  }
+  
+  .ant-badge .ant-badge-count {
+    background: #f7c08a;
+    color: #000;
+    font-weight: bold;
+  }
+  
+
+  /* Ensure Cart link font matches other nav items */
+.navbar .nav-link {
+  font-size: 1rem !important;   /* same size as Home, Categories, etc. */
+}
+
+.navbar .ant-badge .nav-link {
+  font-size: 1rem !important;   /* force Cart text to same size */
+  line-height: 1.5;             /* keeps alignment balanced */
+}
+
+
+/* Remove the underline/border from active nav links */
+.navbar-nav .nav-link.active {
+  border-bottom: none !important;
+  text-decoration: none !important;
+}
+
+
+/* Nav links */
+.navbar-nav .nav-link {
+  color: #000 !important; /* Changed from #fff to black for better visibility */
+  font-size: 1rem;
+  margin: 0 0.6rem;
+  position: relative; /* Essential for positioning the pseudo-element */
+  text-decoration: none;
+  transition: color 0.3s ease;  /* Remove default underline */
+}
+

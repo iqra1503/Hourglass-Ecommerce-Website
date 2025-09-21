@@ -1,0 +1,76 @@
+.product-details {
+    margin-top: 100px !important;
+  }
+  
+  .product-details-info {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+  }
+  
+  .product-details-info h6 {
+    margin-bottom: 20px !important;
+  }
+  
+  .similar-products .card {
+    background-color: rgba(128, 128, 128, 0.097);
+    width: 18rem;
+  }
+  
+  .similar-products .card-name-price {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  
+  .similar-products .card-price {
+    color: rgba(153, 71, 44, 0.825);
+    font-weight: bold;
+  }
+  .similar-products button {
+    border-radius: 0;
+    width: 100%;
+    border-top-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+  }
+  
+  .similar-products .card-text {
+    color: rgb(90, 89, 89);
+  }
+  
+  .similar-products .card img:hover {
+    transform: scale(0.9);
+  }
+  
+  .similar-products .card-img-top {
+    height: 300px !important;
+  }
+
+  /* Container for the product image */
+.product-details .col-md-6:first-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* Ensures the image doesn't overflow its container */
+}
+
+/* Style for the main product image */
+.product-details .card-img-top {
+  max-width: 100%;
+  max-height: 400px; /* Adjust this value as needed */
+  object-fit: contain; /* Prevents the image from being cropped or stretched */
+  border: 1px solid #ccc; /* Adds a subtle border around the image */
+  padding: 10px; /* Adds some space inside the border */
+  border-radius: 8px; /* Rounds the corners of the image container */
+}
+
+/* Style for similar product images */
+.similar-products .card-img-top {
+  width: 100%;
+  height: 200px; /* Set a fixed height for consistency */
+  object-fit: cover; /* This will crop the image to fit the container */
+  border-bottom: 1px solid #ccc;
+}
